@@ -85,7 +85,7 @@ As of Nov 2026 I am still working on **Windows 10, 3060 RTX 12GB VRAM with 32 GB
 
 **My AI videos are available to view here - [AI Video playlist on YT](https://www.youtube.com/playlist?list=PLVCJTJhkunkQSY_QZBMFclmB9-LXOi8WY)**
 
-**The NSFW videos can be found on my [Rumble](https://rumble.com/user/mdkb), or [Vimeo 1](https://vimeo.com/markdkberry/) & in future [Vimeo 2](https://vimeo.com/1233558970) channels.**
+**The NSFW videos (arty imo but not YT's) can be found on my [Rumble](https://rumble.com/user/mdkb), or [Vimeo 1](https://vimeo.com/markdkberry/) & in future [Vimeo 2](https://vimeo.com/1233558970) channels.**
 
 *(All links below are to YT versions of videos, some are wip while I wait for AI to get better. Uncensored versions can be found on [Vimeo 2](https://vimeo.com/1233558970) )*
 
@@ -122,7 +122,7 @@ As of Nov 2026 I am still working on **Windows 10, 3060 RTX 12GB VRAM with 32 GB
 
 ## LICENSING
 
-Most workflows I got from someone else for free and adapted for my uses. I personally don't think workflows should be license controlled or sold, but maybe some people think otherwise. If I can recall where I got them, I try to keep the origin reference in the workflow itself. Help yourself to these workflows, and do with them as you wish, just maybe don't sell them because that sucks for everyone else.
+*Most workflows I got from someone else for free and adapted for my uses. I personally don't think workflows should be license controlled or sold, but maybe some people think otherwise. If I can recall where I got them, I try to keep the origin reference in the workflow itself. Help yourself to these workflows, and do with them as you wish, just maybe don't sell them because that sucks for everyone else.*
 
 
 

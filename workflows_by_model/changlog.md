@@ -2,7 +2,16 @@
 
 *I cant promise to keep this perfectly updated but will try. This will note changes in the workflows and dates of change*
 
-### 20th November 2026 (AEST)
+
+## 2nd December 2026 (AEST)
+
+- added Agent skills folder `workflows_by_model\Minimax-H3\Agent-skills\`
+	- Added the `Ryko Method` of prompting to Agent skills folder for Minimax H3 video
+	- Added Minimax Official guides for prompting to Agent skills folder for convenience.
+
+- Updated AV Bridge workflow to new version, minor changes to info in it. `\workflows_by_model\Minimax-H3\Bridge-2-Videos\MBEDIT - AV Bridge_v11.json`
+
+## 20th November 2026 (AEST)
 
 *I moved all workflow changes from every folder into this file "changelog.md" and will keep it maintained with workflow changes.* 
 *The README.md in this folder will now become purely informational. It's a wip.*

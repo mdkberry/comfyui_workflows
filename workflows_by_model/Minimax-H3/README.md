@@ -6,7 +6,7 @@ This directory contains ComfyUI workflows for the MiniMax H3 video generation mo
 
 ---
 
-## Root Folder Workflows
+## Minimax-H3 Root Folder Workflows
 
 ### MEDIT-Fast-Storyboard_MMH3-DMAD-Taomate-VEDA_v8.json
 A fast storyboarding workflow optimized for quick iteration using the MiniMax H3 model. This version (v8, dated 20th October 2026) incorporates RefMod features and uses Taomate LoRA at 3 steps for initial generation with a second sampler at 6 steps. It experiments with various speedup LoRAs including VEDA (faster but quality hit), DMAD (layered with Taomate for quality improvement), and LightVAE (faster decoding). The workflow uses the reference model with shift_audio reduced to 2 to minimize metallic audio artifacts. Includes detailed notes on LoRA testing results and recommended settings for fast storyboarding on RTX 3060.
@@ -68,4 +68,17 @@ A prompt creation assistant workflow using the 1038lab MiniMax-H3-Promptor custo
 
 ### MBEDIT - MH3-rv2v_PixelSpace-Upscaler-CtxtWndws_v8.json
 A pixel-space video upscaler using CKNPDX context windows for MiniMax H3. Uses MiniMaxH3ReferenceToVideo with reference images, MMH3LoopingSampler for chunked processing (136 frames per chunk, 22 overlap frames), and context window conditioning via MMH3CondSet/MM3HCondSelect. Implements ConditioningZeroOut for clean conditioning, ModelAttentionBackend with kitchen attention, and BasicScheduler with simple 12-step sampling. Designed for upscaling existing video to higher resolution while maintaining temporal consistency through overlapping chunks and context conditioning. Includes resolution reference table (0.2MP to 2.0MP at 16:9) and VRAM optimization notes for RTX 3060.
+
+---
+
+## Agent-skills
+
+### Ryko-prompting-method.md
+In the MiniMax H3 community, **Ryko** (`ryko2467`) is one of the most prolific practitioners when it comes to prompt engineering, A/B testing, and workflow optimization. While he initially adhered strictly to MiniMax's official prompt style guide, extensive hands-on testing led him to evolve a **pragmatic, streamlined prompting philosophy** that cuts out unnecessary token bloat and focuses on how H3's text encoder actually behaves. Give the skill to your LLM when constructing prompts along with the Minimax Official Guide and ask it to complete it using the "Ryko Method".
+
+### Minimax Official Guides\
+Official guides saved here for convenience as markdown files. These are unchanged and taken from the Minimax Official Guide link on hugging face. Check their repo for latest versions:
+-	https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_base_en.md
+
+- https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/docs/VIDEO_PROMPT_WRITING_GUIDE_ref_en.md
 
