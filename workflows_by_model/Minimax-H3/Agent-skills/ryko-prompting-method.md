@@ -1,5 +1,7 @@
 # This is the "Ryko method" and is in contrast to the standard guides recommendations.
 
+Short 8 minute Video discussing use of this is here - [https://www.youtube.com/watch?v=HqZvZZp_zTA](https://www.youtube.com/watch?v=HqZvZZp_zTA)
+
 In the MiniMax H3 community, **Ryko** (`ryko2467`) is one of the most prolific practitioners when it comes to prompt engineering, A/B testing, and workflow optimization. While he initially adhered strictly to MiniMax's official prompt style guide, extensive hands-on testing led him to evolve a **pragmatic, streamlined prompting philosophy** that cuts out unnecessary token bloat and focuses on how H3's text encoder actually behaves.
 
 Below is a complete breakdown of Ryko’s prompting methodology, what he does, and how he constructs prompts. Give it to your LLM when constructing prompts along with the Minimax Official Guide and ask it to complete it using the "Ryko Method".
