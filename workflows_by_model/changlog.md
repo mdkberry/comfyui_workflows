@@ -4,6 +4,8 @@
 
 ## 6th December 2026 (AEST)
 
+- moved "Minimax H3 Image Editing" workflows to the superceded folder because these were using the video model, not the new release of the H3 Image model. I will share workflows on that in the future as it is now my main go-to image editing model, but those are no longer as good, so have been removed.
+
 - Added "workflows_by_model\AAA-Misc_Tools\Cadence_SKIP_ASSIST_001_v1.json" for fixing video clip stutter issues, made by Hudduddud on discord, details in the workflow.
 
 - Added "the stutter issue challenge" to "\workflows_by_model\AAA-Misc_Tools\stutter_issue_challenge\README.md" if anyone can solve the missing pieces read that and let the community know.

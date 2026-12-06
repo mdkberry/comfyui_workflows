@@ -40,16 +40,6 @@ A masked inpainting workflow for MiniMax H3 based on the drozbay inpainting appr
 
 ---
 
-## MMH3_Image-Editing
-
-### MBEDIT - MMH3-QuintForms-image-creation-t2i-8k_v5.json
-A text-to-image creation workflow using MiniMax H3 ref to video model at 8K resolution (7680x4320 / ~33MP) via the QuintForms approach. Uses FL2VA Minimax model with Qwen3VL 32B text encoder, MiniMaxH3TextToVideo node for image generation, and multiple LoRA loaders (PowerLoraStack for proper AdaLN handling). Includes ResolutionSelector for aspect ratio/megapixel control, KSampler with euler scheduler, and VAEDecode for output. Organized into Models, Sampling, Conditioning, and Decoding groups. Designed for high-resolution still image generation using the video model.
-
-### MBEDIT - MMH3-Ryko_Image-edit_v3.json
-An image editing workflow for single-shot image manipulation using MiniMax H3 video model (by Ryko from Discord). Uses FL2VA int8 model with dual VAEs (video and audio). Takes a source image and edit prompt to modify specific elements (hair color, object replacement, etc.). Generates 5 candidate images per run for selection. Includes detailed test notes: successfully changes hair via prompt (\change the hair of the woman on the left to be black with a bob cut\), but struggles with complex replacements like person-swapping between images. Uses MiniMaxH3TextToVideo with reference images for editing.
-
----
-
 ## MMH3_TTS
 
 ### MBEDIT- MMH3-Fast-audio-TTS-only_v7.json
