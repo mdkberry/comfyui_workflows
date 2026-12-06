@@ -9,7 +9,9 @@ https://huggingface.co/Kijai/MiniMax-H3_comfy/blob/main/loras/minimax_h3_fl2v_tu
 
 **The challenge**: find other loras that stop the stutter with the Fl2va model and any loras that work with Ref model *(so far none have)*.
 
-**Post results to**: If you have a demonstrable fix or useful information on this issue, then email me at mark@markdkberry.com or post to one of the github issues that are open about it. 
+**Test prompts**: some test prompts are provided that all caused it. **The trigger** is the particular motion of camera up/down or left/right + subject moving forward/backward, or left/right. The combination  seems to lead to the stutter other situations it doesnt appear, or just isnt noticeable.  
+
+**Post valuable info or confirmed solutions only to**: If you have a demonstrable fix or genuinely useful information on this issue, then email me at mark@markdkberry.com , or post to one of the github issues that are open about it. 
 
 [https://github.com/Comfy-Org/ComfyUI/issues/15426](https://github.com/Comfy-Org/ComfyUI/issues/15426)
 
