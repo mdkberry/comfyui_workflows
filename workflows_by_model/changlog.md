@@ -2,6 +2,15 @@
 
 *I cant promise to keep this perfectly updated but will try. This will note changes in the workflows and dates of change*
 
+## 6th December 2026 (AEST)
+
+- Added "workflows_by_model\AAA-Misc_Tools\Cadence_SKIP_ASSIST_001_v1.json" for fixing video clip stutter issues, made by Hudduddud on discord, details in the workflow.
+
+- Added "the stutter issue challenge" to "\workflows_by_model\AAA-Misc_Tools\stutter_issue_challenge\README.md" if anyone can solve the missing pieces read that and let the community know.
+
+## 3rd December 2026 (AEST)
+
+- Updated drozbay inpainting crop workflow (Minimax) to use x3 subjects for ref images. Tested working. "workflows_by_model\Minimax-H3\Masked-Inpainting" v14.
 
 ## 2nd December 2026 (AEST)
 

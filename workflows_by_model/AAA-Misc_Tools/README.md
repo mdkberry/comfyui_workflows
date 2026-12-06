@@ -1,5 +1,9 @@
 # Workflow Explanations
 
+## Cadence_SKIP_ASSIST_001_v1.json
+
+This is for fixing and smoothing video clips with stutter issues. It was created by huddadudd on discord and his github for it is shared in the workflow.
+
 ## MBEDIT - Color-Match-Images_vrs1.json
 
 This is a simple four-node workflow that performs color matching between two images. It loads two source images — "base_01 (18).png" and "HWM_00A_02G_descend_clearing - base_03.png.png" — and feeds both into a ColorMatch node (from the comfyui-kjnodes custom nodes). The ColorMatch node uses the "mkl" (Monge-Kantorovitch Linear) method at strength 0.8 with undefined checking enabled to transfer the color profile of the first image onto the second image. The color-matched result is then sent to a PreviewImage node for visual inspection. This workflow is useful when you need to harmonize the color grading or lighting of one image to match another reference image.
