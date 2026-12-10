@@ -1,6 +1,6 @@
 # THE MINIMAX H3 VIDEO MODEL STUTTER CHALLENGE
 
-See two example clips with the issue in "\workflows_by_model\AAA-Misc_Tools\stutter_issue_challenge\example_clips_with_issues\" (some people said they couldnt see it on the YoutubeVideo I posted about it here [https://youtu.be/TxulBPSSTXI?si=ynyYb3ORRVqqGAzB](https://youtu.be/TxulBPSSTXI?si=ynyYb3ORRVqqGAzB)
+See two example clips with the issue in `\workflows_by_model\AAA-Misc_Tools\stutter_issue_challenge\example_clips_with_issues\` *(some people said they couldnt see it on the YoutubeVideo I posted about it here [https://youtu.be/TxulBPSSTXI?si=ynyYb3ORRVqqGAzB](https://youtu.be/TxulBPSSTXI?si=ynyYb3ORRVqqGAzB) )*
 
 **Issue**: certain movements trigger a stutter frame every second or so in resulting video clips. It seems to relate to models that output 24fps but are trained on 30fps or 25fps. This is an assumption.
 

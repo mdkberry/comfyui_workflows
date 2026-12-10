@@ -42,6 +42,8 @@ A masked inpainting workflow for MiniMax H3 based on the drozbay inpainting appr
 
 ## MMH3_TTS
 
+Video 11th Dec 2026 (AEST) on using the TTS to swap out dialogue for storyboard - [https://youtu.be/hgiVuIamSIQ](https://youtu.be/hgiVuIamSIQ)
+
 ### MBEDIT- MMH3-Fast-audio-TTS-only_v7.json
 A text-to-speech (TTS) only workflow using MiniMax H3 for audio generation without video. Version 7 (14th November 2026) removes speedup LoRAs and uses 25 then 30 steps for quality, taking ~4 minutes for 15 seconds on RTX 3060. Uses Qwen3VL 32B text encoder, MiniMaxH3TextToVideo configured for audio-only generation, dual samplers (first at 25 steps, second at 30), and VAEDecodeAudio for output. Includes detailed prompt structure with subject definitions for two speakers (S1, S2) with voice timbre references from audio files. Designed for packing dialogue without pauses for later editorial timing adjustment.
 

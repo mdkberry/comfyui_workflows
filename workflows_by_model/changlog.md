@@ -2,9 +2,17 @@
 
 *I cant promise to keep this perfectly updated but will try. This will note changes in the workflows and dates of change*
 
+## 11th December 2026 (AEST)
+
+- video link explaining current dialogue methods using TTS - [https://youtu.be/hgiVuIamSIQ](https://youtu.be/hgiVuIamSIQ)
+
+- updated Minimax TTS workflow with latest improvements on audio results v9
+
 ## 6th December 2026 (AEST)
 
-- moved "Minimax H3 Image Editing" workflows to the superceded folder because these were using the video model, not the new release of the H3 Image model. I will share workflows on that in the future as it is now my main go-to image editing model, but those are no longer as good, so have been removed.
+- added two example clips with stutter issue for anyone to download from the `\workflows_by_model\AAA-Misc_Tools\stutter_issue_challenge` folder as some said they could not see it on the YT video explainer [here](https://www.youtube.com/watch?v=TxulBPSSTXI) 
+
+- moved old "Minimax H3 Image Editing" workflows to the superceded folder because these were using the video model, not the new release of the H3 Image model. I will share workflows on that in the future as it is now my main go-to image editing model, but those are no longer as good, so have been removed.
 
 - Added "workflows_by_model\AAA-Misc_Tools\Cadence_SKIP_ASSIST_001_v1.json" for fixing video clip stutter issues, made by Hudduddud on discord, details in the workflow.
 
